@@ -1,0 +1,1 @@
+Opacplot2 supports a number of Opacity/EoS table formats that are listed in the README. You can 
