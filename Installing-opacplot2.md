@@ -1,4 +1,4 @@
-1. Setup a scientific Python environment including numpy and PyTables [see instructions](//luli/opacplot2/wiki/Install-python-prerequisites) 
+1. Setup a scientific Python environment including numpy and PyTables [see instructions](/luli/opacplot2/wiki/Install-python-prerequisites) 
 
 2. Get the LULI fork of opacplot2:
   
